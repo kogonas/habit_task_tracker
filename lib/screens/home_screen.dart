@@ -49,6 +49,7 @@ class _HomeScreenState extends State<HomeScreen> {
           ? Center(child: Text("No tasks yet. Tap + to add one."))
           : ListView.builder(
               itemCount: tasks.length,
+              // List item widget displaying a single task
               itemBuilder: (context, index) {
                 final t = tasks[index];
                 return ListTile(

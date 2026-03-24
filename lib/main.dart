@@ -11,6 +11,7 @@ void main() async {
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
+// Saves user theme preference using SharedPreferences
   @override
   Widget build(BuildContext context) {
     return ValueListenableBuilder<bool>(

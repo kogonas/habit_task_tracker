@@ -19,15 +19,20 @@ class _AddItemScreenState extends State<AddItemScreen> {
         padding: EdgeInsets.all(16),
         child: Column(
           children: [
+            // Input field for task title
             TextField(
               controller: titleController,
               decoration: InputDecoration(labelText: "Title"),
             ),
+
+            // Input field for task description
             TextField(
               controller: descController,
               decoration: InputDecoration(labelText: "Description"),
             ),
             SizedBox(height: 20),
+
+            // Saves the new task to the database
             ElevatedButton(
               child: Text("Save"),
               onPressed: () async {

@@ -32,6 +32,7 @@ class _DetailsScreenState extends State<DetailsScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            // Displays full details for the selected task
             Text(widget.task.description, style: TextStyle(fontSize: 18)),
             SizedBox(height: 20),
             ElevatedButton(

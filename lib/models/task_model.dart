@@ -13,6 +13,7 @@ class TaskModel {
     this.isCompleted = 0,
   });
 
+  // Converts TaskModel into a map for database storage
   Map<String, dynamic> toMap() {
     return {
       'id': id,
@@ -22,6 +23,7 @@ class TaskModel {
     };
   }
 
+  // Creates a TaskModel object from a database map
   factory TaskModel.fromMap(Map<String, dynamic> map) {
     return TaskModel(
       id: map['id'],

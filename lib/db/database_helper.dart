@@ -15,6 +15,7 @@ class DatabaseHelper {
     return _database!;
   }
 
+  // Initializes the SQLite database and sets up the tasks table
   Future<Database> _initDB(String filePath) async {
     final dbPath = await getDatabasesPath();
     final path = join(dbPath, filePath);
@@ -26,6 +27,7 @@ class DatabaseHelper {
     );
   }
 
+  // Creates the tasks table during first-time database setup
   Future _createDB(Database db, int version) async {
     await db.execute('''
       CREATE TABLE tasks (
@@ -37,17 +39,20 @@ class DatabaseHelper {
     ''');
   }
 
+  // Inserts a new task into the database
   Future<int> insertTask(TaskModel task) async {
     final db = await instance.database;
     return await db.insert('tasks', task.toMap());
   }
 
+  // Retrieves all tasks from the database
   Future<List<TaskModel>> getTasks() async {
     final db = await instance.database;
     final result = await db.query('tasks');
     return result.map((e) => TaskModel.fromMap(e)).toList();
   }
 
+  // Updates an existing task's data
   Future<int> updateTask(TaskModel task) async {
     final db = await instance.database;
     return await db.update(
@@ -58,6 +63,7 @@ class DatabaseHelper {
     );
   }
 
+  // Deletes a task by its ID
   Future<int> deleteTask(int id) async {
     final db = await instance.database;
     return await db.delete('tasks', where: 'id = ?', whereArgs: [id]);

@@ -1,3 +1,4 @@
+// Task model representing a single habit/task item
 class TaskModel {
   int? id;
   String title;

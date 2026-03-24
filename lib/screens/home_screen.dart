@@ -43,6 +43,7 @@ class _HomeScreenState extends State<HomeScreen> {
             },
           )
         ],
+      // ListView displays all tasks from the database
       ),
       body: tasks.isEmpty
           ? Center(child: Text("No tasks yet. Tap + to add one."))

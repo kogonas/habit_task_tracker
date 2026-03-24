@@ -4,11 +4,13 @@ import '../models/task_model.dart';
 
 // Refactored for improved readability and maintainability
 class DatabaseHelper {
+  // Singleton instance used throughout the app
   static final DatabaseHelper instance = DatabaseHelper._init();
   static Database? _database;
 
   DatabaseHelper._init();
 
+  // Provides a single shared database connection
   Future<Database> get database async {
     if (_database != null) return _database!;
     _database = await _initDB('tasks.db');

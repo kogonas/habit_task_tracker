@@ -5,6 +5,7 @@ import 'add_item_screen.dart';
 import 'details_screen.dart';
 import 'settings_screen.dart';
 
+// Base UI layout for Home Screen
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 

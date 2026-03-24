@@ -5,6 +5,7 @@ class TaskModel {
   String description;
   int isCompleted;
 
+// Improved layout structure for Add Task screen
   TaskModel({
     this.id,
     required this.title,

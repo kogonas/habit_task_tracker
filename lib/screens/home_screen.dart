@@ -22,6 +22,7 @@ class _HomeScreenState extends State<HomeScreen> {
     loadTasks();
   }
 
+  // Loads and displays the list of tasks from the database
   Future loadTasks() async {
     tasks = await DatabaseHelper.instance.getTasks();
     setState(() {});
@@ -47,6 +48,7 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
       body: tasks.isEmpty
           ? Center(child: Text("No tasks yet. Tap + to add one."))
+          // Builds the task list UI
           : ListView.builder(
               itemCount: tasks.length,
               // List item widget displaying a single task
@@ -75,6 +77,7 @@ class _HomeScreenState extends State<HomeScreen> {
       // FloatingActionButton used to navigate to Add Task screen
       floatingActionButton: FloatingActionButton(
         child: Icon(Icons.add),
+        // Opens screen to add a new task
         onPressed: () {
           Navigator.push(
             context,

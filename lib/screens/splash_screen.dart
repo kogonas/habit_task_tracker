@@ -24,6 +24,7 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      // Simple splash screen UI shown during app startup
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,

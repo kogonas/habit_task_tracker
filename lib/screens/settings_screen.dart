@@ -11,6 +11,7 @@ class SettingsScreen extends StatelessWidget {
         trailing: ValueListenableBuilder<bool>(
           valueListenable: PreferencesService.themeNotifier,
           builder: (context, isDark, _) {
+            // Allows user to toggle between light and dark mode
             return Switch(
               value: isDark,
               onChanged: (value) {

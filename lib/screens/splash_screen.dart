@@ -8,6 +8,7 @@ class SplashScreen extends StatefulWidget {
   _SplashScreenState createState() => _SplashScreenState();
 }
 
+// Navigates to HomeScreen after splash delay
 class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {

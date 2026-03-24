@@ -15,6 +15,7 @@ class SettingsScreen extends StatelessWidget {
             return Switch(
               value: isDark,
               onChanged: (value) {
+                // Updates theme preference and notifies the app
                 PreferencesService.toggleTheme();
               },
             );

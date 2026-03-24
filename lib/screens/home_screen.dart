@@ -71,6 +71,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 );
               },
             ),
+      // FloatingActionButton used to navigate to Add Task screen
       floatingActionButton: FloatingActionButton(
         child: Icon(Icons.add),
         onPressed: () {
